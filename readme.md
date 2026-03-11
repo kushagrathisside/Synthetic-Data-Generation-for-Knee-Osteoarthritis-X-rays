@@ -242,7 +242,7 @@ Several GAN architectures were explored during the development process.
 
 ---
 
-# 1 Baseline GAN (DCGAN-style)
+### 1. Baseline GAN (DCGAN-style)
 
 Implemented in:
 
@@ -278,7 +278,7 @@ Limitations:
 
 ---
 
-# 2 Wasserstein GAN (WGAN)
+### 2. Wasserstein GAN (WGAN)
 
 Implemented in:
 
@@ -294,7 +294,7 @@ Improvements:
 
 ---
 
-# 3 WGAN with Gradient Penalty (WGAN-GP)
+### 3. WGAN with Gradient Penalty (WGAN-GP)
 
 Adds gradient penalty:
 
@@ -310,7 +310,7 @@ Benefits:
 
 ---
 
-# 4 Conditional WGAN
+### 4. Conditional WGAN
 
 Implemented in:
 
@@ -336,7 +336,7 @@ This allows generation of images corresponding to specific KL grades.
 
 ---
 
-# 5 Conditional WGAN v2 (Final Model)
+### 5. Conditional WGAN v2 (Final Model)
 
 Implemented in:
 
